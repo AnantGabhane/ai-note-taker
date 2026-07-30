@@ -1,0 +1,12 @@
+.env
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+teams_sync*.db
+*_export_teams*.json
+teams_export*.json
+*.json.save
+
+.mimocode/
